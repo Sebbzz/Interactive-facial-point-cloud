@@ -1,0 +1,19 @@
+# Generated runtime outputs
+frame_share/
+capturas/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Processing generated files
+*.class
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
